@@ -1,0 +1,89 @@
+{
+  "description": "Descriptive full-pool style separability on frozen 320-image dataset; not a generalisation estimate.",
+  "model": "openai/clip-vit-base-patch32",
+  "n_images": 320,
+  "knn_5": {
+    "overall_accuracy": 0.86875,
+    "per_style_accuracy": {
+      "Abstract Expressionism": 0.975,
+      "Analytical Cubism": 0.85,
+      "Impressionism": 0.9375,
+      "Surrealism": 0.7125
+    },
+    "chance_baseline": 0.25,
+    "majority_class_baseline": 0.25
+  },
+  "confusion_matrix": {
+    "Abstract Expressionism": {
+      "Abstract Expressionism": 78,
+      "Analytical Cubism": 11,
+      "Impressionism": 2,
+      "Surrealism": 15
+    },
+    "Analytical Cubism": {
+      "Abstract Expressionism": 1,
+      "Analytical Cubism": 68,
+      "Impressionism": 3,
+      "Surrealism": 7
+    },
+    "Impressionism": {
+      "Abstract Expressionism": 0,
+      "Analytical Cubism": 1,
+      "Impressionism": 75,
+      "Surrealism": 1
+    },
+    "Surrealism": {
+      "Abstract Expressionism": 1,
+      "Analytical Cubism": 0,
+      "Impressionism": 0,
+      "Surrealism": 57
+    }
+  },
+  "k_sweep": {
+    "1": 0.865625,
+    "3": 0.8875,
+    "5": 0.86875,
+    "7": 0.86875,
+    "9": 0.86875
+  },
+  "silhouette": {
+    "overall_mean": 0.06599729508161545,
+    "per_style_mean": {
+      "Abstract Expressionism": 0.11487959325313568,
+      "Analytical Cubism": 0.10334106534719467,
+      "Impressionism": 0.0847131758928299,
+      "Surrealism": -0.03894463926553726
+    },
+    "metric": "euclidean",
+    "note": "On L2-normalised vectors, Euclidean and cosine give the same neighbour ordering."
+  },
+  "pilot_comparison": {
+    "overall_5nn": {
+      "pilot": 0.957,
+      "this_run": 0.86875,
+      "direction": "down"
+    },
+    "per_style_5nn": {
+      "Analytical Cubism": {
+        "pilot": 1.0,
+        "this_run": 0.85,
+        "direction": "down"
+      },
+      "Abstract Expressionism": {
+        "pilot": 0.971,
+        "this_run": 0.975,
+        "direction": "up"
+      },
+      "Impressionism": {
+        "pilot": 0.971,
+        "this_run": 0.9375,
+        "direction": "down"
+      },
+      "Surrealism": {
+        "pilot": 0.886,
+        "this_run": 0.7125,
+        "direction": "down"
+      }
+    }
+  }
+}

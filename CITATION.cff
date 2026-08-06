@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Style or Signature? Artist-Disjoint Evaluation of Style Classification in Frozen Vision Embeddings"
+message: "If you use this software or dataset, please cite the paper."
+type: software
+authors:
+  - family-names: Ashton
+    given-names: Rory
+    affiliation: University of Edinburgh
+repository-code: "https://github.com/Rory-A/ml-art-representation"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Style or Signature? Artist-Disjoint Evaluation of Style Classification in Frozen Vision Embeddings"
+  authors:
+    - family-names: Ashton
+      given-names: Rory
+      affiliation: University of Edinburgh
+  collection-title: "Computer Vision - ECCV 2026 Workshops"
+  conference:
+    name: "VISART VIII: Workshop on Computer Vision and Art History"
+    city: "Malmo"
+    country: SE
+  year: 2026

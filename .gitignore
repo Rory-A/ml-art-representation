@@ -206,3 +206,11 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 .DS_Store
+
+# Regenerated or abandoned artefacts
+embeddings/
+data/embeddings_clip_vitb32.npy
+data/embeddings_clip_vitb32_index.csv
+data/paintings-by-style-v2-fullres/
+wikiart_counts_*.csv
+outputs/wikiart_artist_counts.csv

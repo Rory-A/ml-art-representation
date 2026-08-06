@@ -1,0 +1,84 @@
+{
+  "description": "Artist-recognisability control on frozen CLIP ViT-B/32 embeddings. Full-pool leave-one-out 5-NN artist classification cross-tabbed against E2 leave-one-artist-out style accuracy.",
+  "n_images": 320,
+  "n_artists": 32,
+  "k_neighbors": 5,
+  "overall_artist_accuracy": 0.465625,
+  "baselines": {
+    "chance": 0.03125,
+    "majority_class_balanced": 0.03125
+  },
+  "per_movement_mean_recognisability": {
+    "Abstract Expressionism": 0.7125,
+    "Cubism": 0.2375,
+    "Impressionism": 0.4,
+    "Surrealism": 0.5125000000000001
+  },
+  "e3_vs_e2_correlation": {
+    "pearson_r": 0.0629044584473805,
+    "spearman_rho": 0.15156860394963212,
+    "n_artists": 32
+  },
+  "memorisation_quadrant": {
+    "recognisability_median_threshold": 0.45,
+    "style_loao_median_threshold": 0.9,
+    "artists": [
+      {
+        "artist": "Arshile Gorky",
+        "movement": "Abstract Expressionism",
+        "artist_recognisability": 0.9,
+        "style_loao_accuracy": 0.2
+      },
+      {
+        "artist": "Joan Miro",
+        "movement": "Surrealism",
+        "artist_recognisability": 0.5,
+        "style_loao_accuracy": 0.1
+      },
+      {
+        "artist": "Leonora Carrington",
+        "movement": "Surrealism",
+        "artist_recognisability": 0.6,
+        "style_loao_accuracy": 0.8
+      },
+      {
+        "artist": "Max Ernst",
+        "movement": "Surrealism",
+        "artist_recognisability": 0.5,
+        "style_loao_accuracy": 0.5
+      },
+      {
+        "artist": "Paul Delvaux",
+        "movement": "Surrealism",
+        "artist_recognisability": 1.0,
+        "style_loao_accuracy": 0.6
+      },
+      {
+        "artist": "Yves Tanguy",
+        "movement": "Surrealism",
+        "artist_recognisability": 0.8,
+        "style_loao_accuracy": 0.7
+      }
+    ]
+  },
+  "named_memorisation_cases": {
+    "Joan Miro": {
+      "artist": "Joan Miro",
+      "movement": "Surrealism",
+      "artist_recognisability": 0.5,
+      "style_loao_accuracy": 0.1
+    },
+    "Andre Masson": {
+      "artist": "Andre Masson",
+      "movement": "Surrealism",
+      "artist_recognisability": 0.3,
+      "style_loao_accuracy": 0.2
+    },
+    "Arshile Gorky": {
+      "artist": "Arshile Gorky",
+      "movement": "Abstract Expressionism",
+      "artist_recognisability": 0.9,
+      "style_loao_accuracy": 0.2
+    }
+  }
+}

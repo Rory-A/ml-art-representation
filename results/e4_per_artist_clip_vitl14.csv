@@ -1,0 +1,33 @@
+artist,movement,loao_accuracy,n_correct,n_total,artist_recognisability,recog_n_correct
+Albert Gleizes,Cubism,1.0,10,10,0.4,4
+Alfred Sisley,Impressionism,1.0,10,10,0.8,8
+Andre Masson,Surrealism,0.2,2,10,0.1,1
+Arshile Gorky,Abstract Expressionism,0.7,7,10,0.9,9
+Barnett Newman,Abstract Expressionism,1.0,10,10,0.5,5
+Berthe Morisot,Impressionism,1.0,10,10,0.1,1
+Camille Pissarro,Impressionism,1.0,10,10,0.9,9
+Claude Monet,Impressionism,0.9,9,10,0.4,4
+Clyfford Still,Abstract Expressionism,1.0,10,10,1.0,10
+Edgar Degas,Impressionism,0.5,5,10,0.4,4
+Fernand Leger,Cubism,0.6,6,10,0.3,3
+Franz Kline,Abstract Expressionism,1.0,10,10,0.7,7
+Georges Braque,Cubism,1.0,10,10,0.6,6
+Gustave Caillebotte,Impressionism,1.0,10,10,0.3,3
+Hans Hofmann,Abstract Expressionism,0.9,9,10,0.6,6
+Jackson Pollock,Abstract Expressionism,1.0,10,10,0.6,6
+Jacques Villon,Cubism,0.5,5,10,0.9,9
+Jean Metzinger,Cubism,1.0,10,10,0.6,6
+Joan Miro,Surrealism,0.1,1,10,0.8,8
+Juan Gris,Cubism,1.0,10,10,0.1,1
+Lee Krasner,Abstract Expressionism,1.0,10,10,1.0,10
+Leonora Carrington,Surrealism,0.7,7,10,0.8,8
+Louis Marcoussis,Cubism,0.7,7,10,0.2,2
+Mark Rothko,Abstract Expressionism,1.0,10,10,0.9,9
+Mary Cassatt,Impressionism,1.0,10,10,0.9,9
+Max Ernst,Surrealism,0.8,8,10,0.5,5
+Pablo Picasso,Cubism,0.9,9,10,0.2,2
+Paul Delvaux,Surrealism,0.9,9,10,1.0,10
+Pierre-Auguste Renoir,Impressionism,1.0,10,10,0.2,2
+Rene Magritte,Surrealism,0.5,5,10,0.3,3
+Salvador Dali,Surrealism,1.0,10,10,0.6,6
+Yves Tanguy,Surrealism,0.9,9,10,0.9,9

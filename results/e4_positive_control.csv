@@ -1,0 +1,17 @@
+backbone,movement,mean_artist_recognisability,loao_style_accuracy
+clip_vitb32,Abstract Expressionism,0.7125,0.85
+clip_vitb32,Cubism,0.2375,0.8
+clip_vitb32,Impressionism,0.4,0.9
+clip_vitb32,Surrealism,0.5125000000000001,0.5125
+clip_vitl14,Abstract Expressionism,0.7749999999999999,0.95
+clip_vitl14,Cubism,0.41250000000000003,0.8375
+clip_vitl14,Impressionism,0.5,0.925
+clip_vitl14,Surrealism,0.625,0.6375
+dinov2_base,Abstract Expressionism,0.7875,0.9125
+dinov2_base,Cubism,0.35,0.7625
+dinov2_base,Impressionism,0.325,0.875
+dinov2_base,Surrealism,0.48750000000000004,0.375
+resnet50_imagenet,Abstract Expressionism,0.675,0.5375
+resnet50_imagenet,Cubism,0.2375,0.7625
+resnet50_imagenet,Impressionism,0.4125,0.8125
+resnet50_imagenet,Surrealism,0.42500000000000004,0.5

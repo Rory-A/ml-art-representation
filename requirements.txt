@@ -1,13 +1,22 @@
-torch
-torchvision
-transformers
-timm
-pandas
-numpy
-matplotlib
-seaborn
-umap-learn
-scikit-learn
-Pillow
-plotly
-plot_thumbnail_scatter
+# Pinned to the versions verified to reproduce every published accuracy figure.
+# See README, "Reproducibility notes".
+
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.14.1
+numpy==2.4.6
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+matplotlib==3.11.1
+pillow==12.3.0
+umap-learn==0.5.12
+
+# Only needed to rebuild the dataset from Hugging Face with
+# scripts/build_dataset.py. Not needed to reproduce the results, since the
+# dataset is committed.
+datasets>=2.0
+
+# The legacy notebooks under notebooks/ additionally need plotly and the local
+# module notebooks/plot_thumbnail_scatter.py. They are superseded by the scripts
+# above and are not covered by these pins.

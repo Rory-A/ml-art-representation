@@ -1,0 +1,33 @@
+artist,movement,artist_recognisability,style_loao_accuracy
+Albert Gleizes,Cubism,0.4,0.6
+Alfred Sisley,Impressionism,0.9,1.0
+Andre Masson,Surrealism,0.3,0.2
+Arshile Gorky,Abstract Expressionism,0.9,0.2
+Barnett Newman,Abstract Expressionism,0.8,1.0
+Berthe Morisot,Impressionism,0.1,1.0
+Camille Pissarro,Impressionism,0.5,1.0
+Claude Monet,Impressionism,0.1,0.8
+Clyfford Still,Abstract Expressionism,0.8,0.9
+Edgar Degas,Impressionism,0.3,0.6
+Fernand Leger,Cubism,0.1,0.5
+Franz Kline,Abstract Expressionism,0.6,0.9
+Georges Braque,Cubism,0.5,1.0
+Gustave Caillebotte,Impressionism,0.1,0.9
+Hans Hofmann,Abstract Expressionism,0.4,0.9
+Jackson Pollock,Abstract Expressionism,0.5,1.0
+Jacques Villon,Cubism,0.2,0.7
+Jean Metzinger,Cubism,0.4,1.0
+Joan Miro,Surrealism,0.5,0.1
+Juan Gris,Cubism,0.2,1.0
+Lee Krasner,Abstract Expressionism,1.0,0.9
+Leonora Carrington,Surrealism,0.6,0.8
+Louis Marcoussis,Cubism,0.1,0.7
+Mark Rothko,Abstract Expressionism,0.7,1.0
+Mary Cassatt,Impressionism,0.9,1.0
+Max Ernst,Surrealism,0.5,0.5
+Pablo Picasso,Cubism,0.0,0.9
+Paul Delvaux,Surrealism,1.0,0.6
+Pierre-Auguste Renoir,Impressionism,0.3,0.9
+Rene Magritte,Surrealism,0.3,0.6
+Salvador Dali,Surrealism,0.1,0.6
+Yves Tanguy,Surrealism,0.8,0.7

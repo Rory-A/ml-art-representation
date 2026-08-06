@@ -1,0 +1,93 @@
+{
+  "description": "Picasso chronology metric: mean absolute year gap to k nearest neighbours vs 1000-draw random baseline.",
+  "model": "openai/clip-vit-base-patch32",
+  "n_paintings": 1081,
+  "year_range": [
+    1890,
+    1973
+  ],
+  "k_values": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "n_random_draws": 1000,
+  "random_seed": 42,
+  "distribution_k": 10,
+  "clip_vitb32": {
+    "3": {
+      "random_mean_year_gap": 23.177395312981808,
+      "random_std_year_gap": 0.2804173918858755,
+      "pct_reduction": 57.33213375664958,
+      "z_score": -47.386844278025954,
+      "empirical_p_value": 0.0,
+      "knn_mean_year_gap": 9.889300030835647
+    },
+    "5": {
+      "random_mean_year_gap": 23.17720888066605,
+      "random_std_year_gap": 0.2247815833014742,
+      "pct_reduction": 53.739364392341336,
+      "z_score": -55.410610395293624,
+      "empirical_p_value": 0.0,
+      "knn_mean_year_gap": 10.721924144310824
+    },
+    "10": {
+      "random_mean_year_gap": 23.17656401480111,
+      "random_std_year_gap": 0.1500114058273053,
+      "pct_reduction": 46.948705803911125,
+      "z_score": -72.53513021063571,
+      "empirical_p_value": 0.0,
+      "knn_mean_year_gap": 12.295467160037003
+    },
+    "20": {
+      "random_mean_year_gap": 23.177751572617947,
+      "random_std_year_gap": 0.10505920230703229,
+      "pct_reduction": 40.4344004022694,
+      "z_score": -89.20479757429416,
+      "empirical_p_value": 0.0,
+      "knn_mean_year_gap": 13.805966697502313
+    }
+  },
+  "pilot_pct_reduction_range": [
+    40.0,
+    50.0
+  ],
+  "dinov2_vitb14": {
+    "model": "facebook/dinov2-base",
+    "per_k": {
+      "3": {
+        "random_mean_year_gap": 23.176685476410732,
+        "random_std_year_gap": 0.2700405833982116,
+        "pct_reduction": 57.52241315693727,
+        "z_score": -49.36957478041483,
+        "empirical_p_value": 0.0,
+        "knn_mean_year_gap": 9.844896700585878
+      },
+      "5": {
+        "random_mean_year_gap": 23.18250675300648,
+        "random_std_year_gap": 0.22127706380136994,
+        "pct_reduction": 54.03804149144358,
+        "z_score": -56.61396803959576,
+        "empirical_p_value": 0.0,
+        "knn_mean_year_gap": 10.655134135060129
+      },
+      "10": {
+        "random_mean_year_gap": 23.17298464384829,
+        "random_std_year_gap": 0.1572337149852222,
+        "pct_reduction": 48.690212187016535,
+        "z_score": -71.75926228172459,
+        "empirical_p_value": 0.0,
+        "knn_mean_year_gap": 11.8900092506938
+      },
+      "20": {
+        "random_mean_year_gap": 23.180590749306198,
+        "random_std_year_gap": 0.10767365442219612,
+        "pct_reduction": 43.85275256557942,
+        "z_score": -94.40867553982949,
+        "empirical_p_value": 0.0,
+        "knn_mean_year_gap": 13.015263644773357
+      }
+    }
+  }
+}

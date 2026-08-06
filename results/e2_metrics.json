@@ -1,0 +1,124 @@
+{
+  "description": "Leave-one-artist-out style classification on frozen CLIP ViT-B/32 embeddings. Each work classified once when its artist is held out.",
+  "n_images": 320,
+  "n_artists": 32,
+  "naming_fix": {
+    "e1_label": "Analytical Cubism",
+    "e2_label": "Cubism",
+    "ground_truth_key": "cubism",
+    "verdict": "cosmetic",
+    "explanation": "Classification and joins use movement slug 'cubism' in manifest and embeddings index. 'Analytical Cubism' in E1 was only MOVEMENT_TO_DISPLAY for reports/plots. E2 outputs use 'Cubism'. No load-bearing keys changed.",
+    "load_bearing_places_changed": []
+  },
+  "protocol_note": "When an artist is held out, their movement has 70 reference works; the other three movements each have 80. Not rebalanced.",
+  "full_pool_consistency_check": {
+    "e1_reference_overall_k5": 0.8688,
+    "recomputed_overall_k5": 0.86875,
+    "matches_e1": true,
+    "recomputed_per_style_k5": {
+      "Abstract Expressionism": 0.975,
+      "Cubism": 0.85,
+      "Impressionism": 0.9375,
+      "Surrealism": 0.7125
+    }
+  },
+  "loao_k5": {
+    "overall_accuracy": 0.765625,
+    "per_style_accuracy": {
+      "Abstract Expressionism": 0.85,
+      "Cubism": 0.8,
+      "Impressionism": 0.9,
+      "Surrealism": 0.5125
+    }
+  },
+  "loao_k3": {
+    "overall_accuracy": 0.78125,
+    "per_style_accuracy": {
+      "Abstract Expressionism": 0.8875,
+      "Cubism": 0.825,
+      "Impressionism": 0.9125,
+      "Surrealism": 0.5
+    }
+  },
+  "full_pool_vs_loao_k5": {
+    "overall": {
+      "full_pool_acc": 0.86875,
+      "loao_acc": 0.765625,
+      "drop": 0.10312500000000002
+    },
+    "per_style": {
+      "Abstract Expressionism": {
+        "full_pool_acc": 0.975,
+        "loao_acc": 0.85,
+        "drop": 0.125,
+        "loao_mean_across_artists": 0.85,
+        "loao_std_across_artists": 0.24999999999999997
+      },
+      "Cubism": {
+        "full_pool_acc": 0.85,
+        "loao_acc": 0.8,
+        "drop": 0.04999999999999993,
+        "loao_mean_across_artists": 0.8,
+        "loao_std_across_artists": 0.18708286933869708
+      },
+      "Impressionism": {
+        "full_pool_acc": 0.9375,
+        "loao_acc": 0.9,
+        "drop": 0.03749999999999998,
+        "loao_mean_across_artists": 0.8999999999999999,
+        "loao_std_across_artists": 0.13228756555322954
+      },
+      "Surrealism": {
+        "full_pool_acc": 0.7125,
+        "loao_acc": 0.5125,
+        "drop": 0.20000000000000007,
+        "loao_mean_across_artists": 0.5125,
+        "loao_std_across_artists": 0.22603926650031408
+      }
+    }
+  },
+  "per_style_artist_loao_stats_k5": {
+    "Abstract Expressionism": {
+      "mean": 0.85,
+      "std": 0.24999999999999997
+    },
+    "Cubism": {
+      "mean": 0.8,
+      "std": 0.18708286933869708
+    },
+    "Impressionism": {
+      "mean": 0.8999999999999999,
+      "std": 0.13228756555322954
+    },
+    "Surrealism": {
+      "mean": 0.5125,
+      "std": 0.22603926650031408
+    }
+  },
+  "confusion_matrix_loao_k5": {
+    "Abstract Expressionism": {
+      "Abstract Expressionism": 68,
+      "Cubism": 13,
+      "Impressionism": 3,
+      "Surrealism": 18
+    },
+    "Cubism": {
+      "Abstract Expressionism": 11,
+      "Cubism": 64,
+      "Impressionism": 5,
+      "Surrealism": 18
+    },
+    "Impressionism": {
+      "Abstract Expressionism": 0,
+      "Cubism": 1,
+      "Impressionism": 72,
+      "Surrealism": 3
+    },
+    "Surrealism": {
+      "Abstract Expressionism": 1,
+      "Cubism": 2,
+      "Impressionism": 0,
+      "Surrealism": 41
+    }
+  }
+}
