@@ -98,11 +98,6 @@ are large and regenerated automatically when missing.
 fetch experiments that were tested and rejected. See
 `dataset_selection_spec.md` for why.
 
-`notebooks/` and `reports/` hold the earlier pilot study on a smaller,
-unbalanced 140-image set with a random artist holdout rather than a strict
-leave-one-artist-out protocol. It is superseded by the scripts above and kept
-for provenance. Its numbers are not the paper's numbers.
-
 ## Citation
 
 See `CITATION.cff`.

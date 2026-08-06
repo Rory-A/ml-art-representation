@@ -16,7 +16,3 @@ umap-learn==0.5.12
 # scripts/build_dataset.py. Not needed to reproduce the results, since the
 # dataset is committed.
 datasets>=2.0
-
-# The legacy notebooks under notebooks/ additionally need plotly and the local
-# module notebooks/plot_thumbnail_scatter.py. They are superseded by the scripts
-# above and are not covered by these pins.
