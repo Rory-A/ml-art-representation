@@ -15,9 +15,14 @@ preferred-citation:
     - family-names: Ashton
       given-names: Rory
       affiliation: University of Edinburgh
-  collection-title: "Computer Vision - ECCV 2026 Workshops"
   conference:
-    name: "VISART VIII: Workshop on Computer Vision and Art History"
-    city: "Malmo"
-    country: SE
+    name: "VISART VIII: Workshop on Computer VISion for ART Analysis, at the European Conference on Computer Vision (ECCV)"
   year: 2026
+  # To add once the proceedings are published:
+  #   collection-title  the Springer LNCS workshop volume title
+  #   volume            the LNCS volume number
+  #   publisher         Springer
+  #   start / end       page range
+  #   doi               the paper DOI
+  #   editors           the volume editors
+  #   conference.city / conference.country / conference.date-start
