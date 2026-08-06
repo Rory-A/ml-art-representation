@@ -101,7 +101,11 @@ def embed_clip(
 
         with torch.no_grad():
             features = model.get_image_features(pixel_values=pixel_values)
-            batch_emb = features / features.norm(dim=-1, keepdim=True)
+            if hasattr(features, "pooler_output"):
+                batch_emb = features.pooler_output
+            else:
+                batch_emb = features
+            batch_emb = batch_emb / batch_emb.norm(dim=-1, keepdim=True)
 
         embeddings.append(batch_emb.cpu().numpy().astype(np.float32))
 

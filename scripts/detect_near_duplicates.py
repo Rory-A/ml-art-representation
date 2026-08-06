@@ -47,7 +47,11 @@ def embed_images(
         pixel_values = inputs["pixel_values"].to(device)
 
         with torch.no_grad():
-            batch_emb = model.get_image_features(pixel_values=pixel_values)
+            features = model.get_image_features(pixel_values=pixel_values)
+            if hasattr(features, "pooler_output"):
+                batch_emb = features.pooler_output
+            else:
+                batch_emb = features
             batch_emb = batch_emb / batch_emb.norm(dim=-1, keepdim=True)
 
         embeddings.append(batch_emb.cpu().numpy().astype(np.float32))

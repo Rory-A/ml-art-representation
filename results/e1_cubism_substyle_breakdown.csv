@@ -1,0 +1,19 @@
+section,path,artist,source_substyle,predicted_style,correct_count,misclassified_count,misclassification_rate,total_in_class,class_fraction,error_share_of_all_cubism_errors
+misclassified_detail,data/paintings-by-style-v2/cubism/albert-gleizes/04.jpg,Albert Gleizes,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/albert-gleizes/06.jpg,Albert Gleizes,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/fernand-leger/03.jpg,Fernand Leger,Cubism,Impressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/fernand-leger/04.jpg,Fernand Leger,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/fernand-leger/08.jpg,Fernand Leger,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/fernand-leger/09.jpg,Fernand Leger,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/jacques-villon/02.jpg,Jacques Villon,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/jacques-villon/05.jpg,Jacques Villon,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/louis-marcoussis/02.jpg,Louis Marcoussis,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/louis-marcoussis/03.jpg,Louis Marcoussis,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/louis-marcoussis/05.jpg,Louis Marcoussis,Cubism,Abstract Expressionism,,,,,,
+misclassified_detail,data/paintings-by-style-v2/cubism/pablo-picasso/08.jpg,Pablo Picasso,Cubism,Abstract Expressionism,,,,,,
+substyle_error_summary,,,Analytical Cubism,,9.0,0.0,0.0,,,
+substyle_error_summary,,,Cubism,,48.0,12.0,0.2,,,
+substyle_error_summary,,,Synthetic Cubism,,11.0,0.0,0.0,,,
+substyle_class_baseline,,,Analytical Cubism,,,0.0,0.0,9.0,0.1125,0.0
+substyle_class_baseline,,,Cubism,,,12.0,0.2,60.0,0.75,1.0
+substyle_class_baseline,,,Synthetic Cubism,,,0.0,0.0,11.0,0.1375,0.0
