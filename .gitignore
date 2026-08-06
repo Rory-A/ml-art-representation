@@ -213,4 +213,5 @@ data/embeddings_clip_vitb32.npy
 data/embeddings_clip_vitb32_index.csv
 data/paintings-by-style-v2-fullres/
 wikiart_counts_*.csv
+wikiart_artist_counts.csv
 outputs/wikiart_artist_counts.csv
